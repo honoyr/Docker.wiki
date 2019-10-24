@@ -1,1 +1,1 @@
-footer
+[Author](https://github.com/honoyr) 
