@@ -1,1 +1,1 @@
-[Author](https://github.com/honoyr) 
+[Author](https://github.com/honoyr) honoyr
